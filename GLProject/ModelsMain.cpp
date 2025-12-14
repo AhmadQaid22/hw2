@@ -36,7 +36,6 @@ bool isPaused = false;
 bool waitForSolarEclipse = false;
 bool waitForLunarEclipse = false;
 
-// Orbit drawing variables
 unsigned int earthOrbitVAO = 0;
 unsigned int moonOrbitVAO = 0;
 int earthOrbitPoints = 0;
@@ -171,7 +170,7 @@ void processInput(GLFWwindow* window) {
     }
 }
 
-// --- UTILITIES ---
+
 
 unsigned int loadTexture(const char* path) {
     unsigned int textureID;
